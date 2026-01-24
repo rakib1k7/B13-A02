@@ -94,6 +94,39 @@ nav button{
     font-size: 16px;
     color: #FFFFFF;
 }
-
-
+/* podcast section */
+.podcast-section{
+    background-color: #1A0B2E;
+    width: 1600px;
+    height: 446px;
+}
+.podcast-container{
+    width: 1200px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #FFFFFF;
+}
+.cast-container h1{
+    padding-top: 188px;
+    font-size: 48px;
+}
+.podcast-container p{
+    padding-top: 18px;
+    font-size: 16px;
+}
+.podcast-insights{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 160px;
+}
+.insight h1{
+    color: #00FF88;
+    font-size: 48px;
+}
+.insight p{
+    font-size: 16px;
+}
 
