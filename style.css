@@ -192,3 +192,55 @@ nav button{
     border-radius: 40px;
 }
 
+/* feature section */
+.feature-section{
+    width: 1600px;
+    height: 1276px;
+    background-color: #230E3D;
+}
+.feature-container{
+    width: 1200px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-box {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.card-1st{
+    /* border: 2px solid burlywood; */
+    background-color: #351165;
+    border-radius: 15px;
+    color: #FFFFFF;
+}
+.card-2nd{
+background-color: #351165;
+    border-radius: 15px;
+    color: #FFFFFF;
+}
+.card-3rd{
+background-color: #351165;
+    border-radius: 15px;
+    color: #FFFFFF;
+}
+
+.feature-container h3{
+    color: #FFFFFF;
+    font-size: 48px;
+    padding-top: 120px;
+    text-align: center;
+}
+.host-card {
+    width: 1200px;
+    max-width: 1200px;
+    color: #FFFFFF;
+}
+
