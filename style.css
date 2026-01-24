@@ -129,4 +129,66 @@ nav button{
 .insight p{
     font-size: 16px;
 }
+   /* Wavetech section */
+.WaveTech-Section{
+    width: 1600px;
+    height: 1121px;
+    background-color: #230E3D;
+    color: #FFFFFF;
+}
+.WaveTech-Section{
+    text-align: center;
+    color: #FFFFFF;
+}
+.WaveTech-container{
+    width: 1200px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.WaveTech-container h1{
+    padding-top: 120px;
+    text-align: center;
+    font-size: 48px;
+}
+.WaveTech-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3,200px);
+    padding-top: 40px;
+    gap: 10px;
+}
+
+
+.card1{
+    /* grid-column:span 1; */
+    grid-row:span 2;
+    background-color: #351165;
+    padding: 10px;
+    border-radius: 40px;
+}
+
+.card2{
+    grid-column: span 2;
+    background-color: #351165;
+    padding: 10px;
+    border-radius: 40px;
+}
+.card3{
+    grid-column: span 2;
+        background-color: #351165;
+    padding: 10px;
+    border-radius: 40px;
+}
+.card4{
+    grid-column: span 2;
+        background-color: #351165;
+    padding: 10px;
+    border-radius: 40px;
+}
+.card5{
+    grid-column: span 1;
+        background-color: #351165;
+    padding: 10px;
+    border-radius: 40px;
+}
 
